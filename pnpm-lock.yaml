@@ -27,11 +27,11 @@ importers:
         specifier: 0.50.1
         version: 0.50.1(supports-color@7.2.0)
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-sort-json:
         specifier: 4.3.0
-        version: 4.3.0(prettier@3.10.1)
+        version: 4.3.0(prettier@3.10.3)
 
 packages:
 
@@ -1198,8 +1198,8 @@ packages:
     peerDependencies:
       prettier: ^3.0.0
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -2780,11 +2780,11 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  prettier-plugin-sort-json@4.3.0(prettier@3.10.1):
+  prettier-plugin-sort-json@4.3.0(prettier@3.10.3):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.3
 
-  prettier@3.10.1: {}
+  prettier@3.10.3: {}
 
   pretty-data@0.40.0: {}
 
